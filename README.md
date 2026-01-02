@@ -5,7 +5,7 @@
 python -m venv venv
 venv\Scripts\activate
 ```
-- Download the (https://www.kaggle.com/datasets/vencerlanz09/sea-animals-image-dataste)Sea animals Dataset from kaggle 
+- Download the [Sea Animal dataset](https://www.kaggle.com/datasets/vencerlanz09/sea-animals-image-dataste)
 
 - Paste the dataset in datasets/ directory and run the seperateImages.py file
 ```bash
