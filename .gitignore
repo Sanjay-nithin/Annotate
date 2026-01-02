@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 logs/
 representative_samples/
+final_labels/
+annotations/
