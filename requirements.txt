@@ -1,0 +1,21 @@
+clip @ git+https://github.com/openai/CLIP.git
+openvino==2024.6.0
+openvino-dev==2024.6.0
+faiss-cpu
+hdbscan
+umap-learn
+pandas
+seaborn
+torch
+torchvision
+scikit-learn
+plotly
+ftfy
+regex
+tqdm
+onnx
+onnxscript
+pillow
+numpy
+matplotlib
+scipy
